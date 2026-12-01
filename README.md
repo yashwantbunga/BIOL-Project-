@@ -87,13 +87,12 @@ The analysis uses one small cohort and inherits the original study's joint RMA n
 
 Future work would evaluate the fixed workflow in an independent dataset. The results do not establish clinical biomarkers or diagnostic performance in new populations.
 Team contributions
-Yashwant Bunga: Classification workflow, comparison of logistic regression and random forest, evaluation metrics, performance figures, and the methods and results sections. Yashwant also manages the GitHub uploads and project documentation.
+Yashwant Bunga: Classification workflow, comparison of logistic regression and random forest, evaluation metrics, performance figures, and the methods and results sections.
 
-Vinay Ilapuram: Data preparation and quality checks, patient and tissue metadata, probe annotations, expression heatmap, and biological interpretation. Vinay also contributes to the background and discussion, including biological sources and limitations.
+Vinay Ilapuram: Data preparation and quality checks, patient and tissue metadata, probe annotations, expression heatmap, and biological interpretation, contribution to the background and discussion, including biological sources and limitations.
 
 Both members review the notebook outputs and final report.
-AI use
-ChatGPT assisted with project planning, notebook code, debugging, biological-note wording, and project documentation. It also helped prepare the report, presentation, and speaking script. Scores come from the executed analysis. See [ai_usage.md](ai_usage.md) for the assistance and verification record.
+
 References
 - Landi et al. (2008). Gene expression signature of cigarette smoking and its role in lung adenocarcinoma development and survival. PLoS ONE, 3(2), e1651. https://doi.org/10.1371/journal.pone.0001651
 - NCBI GEO. GSE10072 dataset and GPL96 platform records, linked above.
