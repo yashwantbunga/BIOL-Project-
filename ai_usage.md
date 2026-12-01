@@ -1,24 +1,16 @@
-# AI Use
+AI Use and Verification
+How ChatGPT was used
+ChatGPT supported project by helped debug errors and refine parts of the notebook code. It also helped organize biological notes and improve the wording and structure of the report, slides, speaking notes, and repository documentation.
+Team work
+We ran the notebook in Google Colab and used its saved tables and figures to address our research question. Our work included checking outputs, examining model comparisons, preparing the submission, and maintaining the GitHub repository. Individual responsibilities are described in the README and report.
+Verification
+The executed notebook includes checks for:
+- Alignment between expression values, sample labels, and patient identifiers.
+- Keeping samples from the same patient together during cross-validation.
+- Fitting preprocessing and feature selection within training folds only.
+- Using the same folds across models and recording held-out predictions.
+Reported scores come from the executed analysis. Biological notes include source URLs and flag ambiguous gene mappings. AI suggestions were reviewed alongside notebook outputs and source information, rather than used as scientific references.
+Reproducibility and privacy
+The final notebook retains its outputs and records software versions and random seed 42. The README explains how to run it, and environment.yml documents a local setup using the recorded analysis-package versions. Related AI requests and revisions are retained in the project ChatGPT conversation.
 
-ChatGPT assisted with refining notebook code, explaining analysis steps, and debugging errors. It also helped revise project documentation.
-
-## Verification
-
-The notebook was executed in Google Colab from beginning to end. Checks confirmed that:
-
-- Expression values matched the sample metadata.
-- Samples from the same patient stayed in one validation fold.
-- Feature selection and preprocessing were fitted within training folds.
-- Each sample received one held-out prediction per model configuration.
-- Model comparisons and plots were generated successfully.
-
-Reported scores are calculated from the executed analysis, not supplied by AI.
-
-## Record of Assistance
-
-- Prepared the initial data-download and quality-check workflow.
-- Refined code and helped troubleshoot execution.
-- Added initial model comparisons and result plots.
-- Improved comments and explanations for readability.
-
-The related prompts and responses are retained in the project ChatGPT conversation. Further debugging requests, changes, and verification steps will be added as the project continues.
+The dataset is publicly available through NCBI GEO. No private patient information was supplied to ChatGPT. The team remains responsible for the final submission and for explaining the methods, results, and limitations.
